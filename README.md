@@ -1,11 +1,17 @@
 # Naman Singh
 
-**Backend-leaning full-stack developer · Node.js and AI tooling · B.Tech CSE, GLA University ’28**
+**AI Full-Stack Developer** · B.Tech CSE, GLA University ’28
 
-I like systems that don’t fail quietly. What happens when the database goes offline, when the worker count changes, or when someone steps into a world that hasn’t loaded yet?
+I build Node.js APIs and AI features that make failures visible instead of quietly losing results.
 
-[Outlook](mailto:naman.singh05@outlook.com) · [Gmail](mailto:naman.2002.as@gmail.com) · [LinkedIn](https://www.linkedin.com/in/naman-singh-dev/)  
-Open to remote software engineering internships and paid freelance work.
+**GSSoC ’26 Top 50 Winner** · **160 merged PRs** · **9 repos** · **13/13 weeks active**  
+<sub>PR, repo, and week totals are self-reported for GSSoC ’26.</sub>
+
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=7ee787) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61dafb) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47a248) ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=ee4c2c) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=79c0ff)
+
+[LinkedIn](https://www.linkedin.com/in/naman-singh-dev/) · [Request résumé](mailto:naman.singh05@outlook.com?subject=Resume%20request) · [Email](mailto:naman.singh05@outlook.com)
+
+Open to remote software engineering internships and paid freelance work. [Gmail](mailto:naman.2002.as@gmail.com) · [Explore Namancraft](https://namann5.github.io/namancraft/)
 
 ## The Handoff Atlas
 
