@@ -1,0 +1,38 @@
+name: README link check
+
+on:
+  pull_request:
+    paths: [README.md, .github/workflows/readme-links.yml]
+  push:
+    branches: [main]
+    paths: [README.md, .github/workflows/readme-links.yml]
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the README
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - name: Check public README links
+        uses: lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411 # v2.8.0
+        with:
+          fail: true
+          token: ''
+          # LinkedIn profiles and GitHub search are not reliably checkable without sign-in.
+          args: >-
+            --no-progress
+            --exclude-all-private
+            --timeout 15
+            --max-retries 2
+            --exclude '^https://www[.]linkedin[.]com/in/'
+            --exclude '^https://github[.]com/search[?]'
+            README.md
