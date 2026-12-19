@@ -4,7 +4,7 @@
 
 I like systems that don’t fail quietly. I build APIs with Node.js, Express, and MongoDB, and I’m often most interested in what happens at the boundaries: when a packet changes workers, a database goes away, or the same request arrives twice.
 
-[Enter Namancraft](https://namann5.github.io/namancraft/) · [LinkedIn](https://www.linkedin.com/in/naman-singh-dev/) · [Email](mailto:naman.2002.as@gmail.com)
+[Enter Namancraft](https://namann5.github.io/namancraft/) · [LinkedIn](https://www.linkedin.com/in/naman-singh-dev/) · [Email](mailto:naman.2002.as@gmail.com) · [Outlook](mailto:naman.singh05@outlook.com)
 
 ## The Handoff Atlas
 
