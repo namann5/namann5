@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+<title id="title">Naman Singh's handoff atlas</title>
+<desc id="desc">An engineering route through four stations. Packet lanes fan out and reunite, a scan response routes past an unavailable store, two deliveries converge into one record, and a path enters a voxel portal.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#374452" stroke-width=".6"/></pattern><clipPath id="card"><rect x="1" y="1" width="758" height="258" rx="16"/></clipPath></defs>
+<g clip-path="url(#card)">
+<rect width="760" height="260" fill="#121923"/>
+<rect x="22" y="67" width="716" height="128" rx="9" fill="#1b2634" stroke="#394553"/>
+<rect x="22" y="67" width="716" height="128" rx="9" fill="url(#grid)" opacity=".52"/>
+<path d="M202 81V180m181-99v99m181-99v99" stroke="#394553" stroke-dasharray="3 5"/>
+<text x="27" y="30" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="650" fill="#a7b9c5" text-anchor="start">NAMAN SINGH / ENGINEERING FIELD NOTES</text>
+<text x="27" y="54" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="750" fill="#eef3ed" text-anchor="start">WHAT SURVIVES THE HANDOFF?</text>
+<path d="M624 39h104m-30-10h30m-12-10h12" stroke="#677f92" stroke-width="1.3"/>
+<path d="M42 133h676" stroke="#263242" stroke-width="9" stroke-linecap="round"/>
+<path d="M42 133h676" stroke="#677f92" stroke-width="1.25" stroke-dasharray="3 6"/>
+<g stroke="#77dbdb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M49 133h19l26-27h28l22 27h22M68 133h76M68 133l26 27h28l22-27"/>
+  <rect x="97" y="101" width="21" height="10" rx="2" fill="#1b2634"/><rect x="97" y="128" width="21" height="10" rx="2" fill="#1b2634"/><rect x="97" y="155" width="21" height="10" rx="2" fill="#1b2634"/><circle cx="166" cy="133" r="5" fill="#1b2634"/>
+</g>
+<g stroke="#f0a17c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M223 133h27l18-21h42l18 21h17"/><path d="M284 113v39" stroke-dasharray="3 6"/>
+  <rect x="270" y="97" width="31" height="29" rx="4" fill="#1b2634"/><path d="M274 117l7-7 6 5 4-3 6 5"/>
+  <ellipse cx="284" cy="153" rx="14" ry="5" fill="#1b2634"/><path d="M270 153v12c0 7 28 7 28 0v-12"/>
+  <path d="M306 151l8 8m0-8l-8 8"/><circle cx="345" cy="133" r="5" fill="#1b2634"/>
+</g>
+<g stroke="#91b8f3" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M410 113h25l29 20h50m-104 19h25l29-19"/>
+  <rect x="410" y="107" width="13" height="12" rx="2" fill="#1b2634"/><rect x="410" y="146" width="13" height="12" rx="2" fill="#1b2634"/>
+  <circle cx="464" cy="133" r="5" fill="#1b2634"/><rect x="492" y="120" width="23" height="26" rx="3" fill="#1b2634"/><path d="M497 133l4 4 8-9"/>
+</g>
+<g stroke="#cfa8fa" stroke-width="2" stroke-linejoin="round">
+  <path d="M582 133h57" fill="none" stroke-dasharray="3 5"/>
+  <path d="M610 163l38-22 54 22-39 23z" fill="#423456" stroke="none"/>
+  <path d="M620 158v-45l36-21v45z" fill="#1b2634"/>
+  <path d="M656 92l21 9v46l-21-10z" fill="#423456"/>
+  <path d="M620 113l21 9 36-21-21-9z" fill="#624587"/>
+  <path d="M641 122l36-21v46l-36 21z M650 129v24l18-10v-24z" fill="#cfa8fa" fill-rule="evenodd"/>
+  <path d="M652 132l13-7v16l-13 7z" fill="#624587" stroke="none"/>
+  <path d="M642 161l-9 5m37-49l7-4m-14 45l-8 5" fill="none" stroke="#1b2634"/>
+  <path d="M689 139h19m-4-5l5 5-5 5" fill="none" stroke="#cfa8fa" stroke-linecap="round"/>
+</g>
+<path d="M106 197v9" stroke="#77dbdb" stroke-width="2"/><text x="106" y="228" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="750" fill="#77dbdb" text-anchor="middle">01 / REPLAY</text>
+<path d="M287 197v9" stroke="#f0a17c" stroke-width="2"/><text x="287" y="228" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="750" fill="#f0a17c" text-anchor="middle">02 / RETURN</text>
+<path d="M468 197v9" stroke="#91b8f3" stroke-width="2"/><text x="468" y="228" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="750" fill="#91b8f3" text-anchor="middle">03 / SETTLE</text>
+<path d="M649 197v9" stroke="#cfa8fa" stroke-width="2"/><text x="649" y="228" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="750" fill="#cfa8fa" text-anchor="middle">04 / ENTER</text>
+<path d="M27 243h706" stroke="#394553"/>
+</g><rect x="1" y="1" width="758" height="258" rx="16" fill="none" stroke="#394553" stroke-width="2"/>
+</svg>
