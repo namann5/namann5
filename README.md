@@ -1,115 +1,28 @@
-<h1 align="center">Naman Singh</h1>
+# Naman Singh
 
-<p align="center">
-  <b>Fullstack AI Engineer · SDE</b> · Agra, Uttar Pradesh, India</b>
-</p>
+**Full-stack developer focused on Node.js, REST APIs, and software reliability.**
 
-I'm a Fullstack AI Engineer building intelligent systems with computer vision,
-NLP, and backend services. I explore auth bugs, source security, and ship
-production-grade AI implementations. Open to internships, remote roles and
-freelance work.
+I'm a B.Tech Computer Science student at GLA University (Class of 2028). I work with JavaScript, Node.js, Express, MongoDB, and React. I'm open to remote internships and paid freelance work.
 
-Now: prepping for placements — DSA, system design, and AI write-ups.
+[Explore Namancraft, my interactive portfolio](https://namann5.github.io/namancraft/) · [LinkedIn](https://www.linkedin.com/in/naman-singh-513260299) · [Email](mailto:naman.2002.as@gmail.com)
 
-<p align="center">
-  <a href="https://githubcard.com/namann5/card?utm_source=github&utm_medium=readme">
-    <img src="https://githubcard.com/namann5.svg?d=12IqjPwaw7T3" alt="namann5's GitHubCard">
-  </a>
-</p>
+## Selected projects
 
-## What I build
+### [DeepScan](https://github.com/namann5/Ai_deepfake) · Node.js, Express, MongoDB, React
 
-- **[DeepScan](https://github.com/namann5/Ai_deepfake)** — tells you whether an image is AI-generated: Xception inference, EXIF camera/GPS forensics, weighted score fusion across a four-service Docker stack. I owned backend and testing.
-  [Live](https://ai-deepfake-rouge.vercel.app) · `Node.js` `FastAPI` `PyTorch` `React` `MongoDB`
-- **[AnimeVerse](https://github.com/namann5/Anime-muesuem)** — a museum you walk
-  through instead of scroll: era timelines, a cinema, a 3D character gallery on
-  React + Firebase. 85 commits. [Live](https://animeverse-mvp.vercel.app) · `React` `Firebase`
-- **[Packet_analyzer](https://github.com/namann5/Packet_analyzer)** — a DPI
-  engine in C++. Parses PCAP byte-by-byte and pulls the hostname out of TLS
-  Client Hellos (HTTPS leaks SNI in plaintext before encryption starts), then
-  blocks flows by IP/app/domain rule. Packets route reader → load balancer →
-  fast path by consistent hash of the 5-tuple, so every packet of one
-  connection always lands on the same thread. Live capture via libpcap,
-  JSON rules + CLI, CI on Linux/macOS/Windows.
-- **[UpiWithoutInternet](https://github.com/namann5/UpiWithoutInternet)** —
-  offline UPI over a Bluetooth-style mesh: the payment hops phone-to-phone
-  encrypted until one device gets signal, then the Spring Boot backend claims
-  the ciphertext hash atomically — three bridges delivering the same packet at
-  once still settle exactly once — decrypts and pays out. Hybrid RSA-OAEP +
-  AES-256-GCM, freshness window, 47 tests. `Java` `Spring Boot`
-- **[namancraft](https://github.com/namann5/namancraft)** — a Minecraft-style
-  3D portfolio in the browser: voxel world with portal dimensions for projects,
-  skills and socials, custom voxel mesher, Blender pipeline that generates the
-  world, day/night cycle, touch controls, live GitHub and LeetCode numbers.
-  React Three Fiber. [Live](https://namann5.github.io/namancraft/)
+A team project that analyzes images and videos for signs of synthetic media. I contributed to its API and testing. When MongoDB is disconnected, the image and video endpoints can still return the scan result without saving it to history. [See the change](https://github.com/namann5/Ai_deepfake/commit/4c64ce3ab0e7a2517695a23b46b033cc13127eab)
 
-How they work, in one picture:
+### [Packet Analyzer](https://github.com/namann5/Packet_analyzer) · C++, Meson, GitHub Actions
 
-**DeepScan**
+A multithreaded tool for replaying and filtering packet captures. Its key test is whether changing the worker count changes which packets pass through. The linked PR run passed all 13 CI jobs, including Windows, macOS, and Linux builds, browser checks, and sanitizer tests. [See the CI run](https://github.com/namann5/Packet_analyzer/actions/runs/50255349521)
 
-```mermaid
-flowchart LR
-    B[React SPA] -->|multipart upload| E[Express 5 · validation]
-    E -->|image bytes| X[FastAPI · PyTorch · Xception]
-    E -->|EXIF parse| F[Score fusion]
-    X --> F
-    F --> D[(MongoDB 7)]
-```
+### [UPI Mesh Demo](https://github.com/namann5/UpiWithoutInternet) · Payment simulation
 
-**Packet_analyzer**
+A software simulation of delayed payment delivery. The case I wanted to demonstrate: when multiple simulated devices forward the same request, the demo ledger records only one settlement. No real UPI transfers or funds are involved.
 
-```mermaid
-flowchart LR
-    C[PCAP file / live NIC] --> R[Reader thread]
-    R -->|hash of 5-tuple| L[Load balancers]
-    L --> F[Fast paths · SNI · rules]
-    F -->|pass| W[Write output PCAP]
-    F -->|block| D[Drop and count]
-```
+## Selected open-source work
 
-**UpiWithoutInternet**
+- **[MergeShip #887](https://github.com/Coder-s-OG-s/MergeShip/pull/887):** Fixed a weekly usage chart that always showed zero. The chart now reads from the same event source as the summary cards and uses the same UTC week boundaries. Merged after maintainer review.
+- **[UltimateHealth #2320](https://github.com/SB2318/UltimateHealth/pull/2320):** Removed token values from login logs while keeping a signal that a token was received. Merged.
 
-```mermaid
-flowchart LR
-    A[Sender phone · offline] -->|encrypt · RSA + AES-GCM| G[Mesh gossip · TTL hops]
-    G --> B[Bridge gets 4G]
-    B -->|HTTPS POST| H[SHA-256 + atomic claim]
-    H --> X[Decrypt · 24h freshness check]
-    X --> Z[Settle exactly once]
-```
-
-## What I patch
-
-Auth tokens used to go straight into the console — and from there into Metro
-logs, device logs and Sentry. From a [merged fix](https://github.com/SB2318/UltimateHealth/pull/2320):
-
-```diff
-- console.log('[Login] res.data.token:', res.data?.token);
-+ console.log('[Login] res.data.token:', res.data?.token ? 'present' : 'absent');
-```
-
-The log still tells you the token arrived; it just doesn't print the value.
-
-Other things that made it through review, all merged:
-
-- [Auth token never persisted in plaintext storage](https://github.com/SB2318/UltimateHealth/pull/2306)
-- [Bypassable regex sanitizer replaced with an entity-aware tag sanitizer](https://github.com/SB2318/UltimateHealth/pull/2354)
-- [Hardcoded Vultr API credential pulled out of source](https://github.com/SB2318/UltimateHealth/pull/2356)
-
-## Open source
-
-179 merged pull requests in repositories I don't own · 0 open —
-[browse them yourself](https://github.com/search?q=author%3Anamann5+is%3Apr+is%3Amerged&type=pullrequests).
-
-## Contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/naman-singh-513260299"><img src="https://img.shields.io/badge/LinkedIn-namann5-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:naman.2002.as@gmail.com"><img src="https://img.shields.io/badge/Gmail-naman.2002.as%40gmail.com-D93025?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://noctratech.me"><img src="https://img.shields.io/badge/noctratech.me-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://leetcode.com/namann5"><img src="https://img.shields.io/badge/LeetCode-namann5-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=namann5&style=flat&color=1f6feb" alt="Profile views">
-</p>
+[Browse merged pull requests](https://github.com/search?q=author%3Anamann5+is%3Apr+is%3Amerged&type=pullrequests)
