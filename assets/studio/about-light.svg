@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190" role="img" aria-labelledby="title desc"><title id="title">About Naman</title><desc id="desc">Naman Singh, AI full-stack developer and 2028 CSE student at GLA University. Node.js backend, React interfaces, AI integrations and networking.</desc>
+<rect x="0" y="0" width="960" height="190" fill="#e5e9ed" rx="16"/>
+<rect x="3" y="3" width="954" height="184" fill="#9baebd" rx="13"/>
+<rect x="4.5" y="4.5" width="951" height="181" fill="#edf3f6" rx="12"/>
+<rect x="13" y="12" width="4" height="4" fill="#176f4c" />
+<rect x="20" y="12" width="4" height="4" fill="#08758c" />
+<rect x="27" y="12" width="4" height="4" fill="#7046aa" />
+<text x="27" y="38" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="19" fill="#176f4c" font-weight="700" letter-spacing="1.2">&gt; ABOUT / THE BUILDER</text>
+<text x="27" y="75" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="34" fill="#15283b" font-weight="700">Naman Singh</text>
+<text x="27" y="103" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="19" fill="#08758c" font-weight="700">AI FULL-STACK DEVELOPER</text>
+<text x="27" y="131" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="17" fill="#50667b" >I build APIs and AI features that make failures visible.</text>
+<text x="27" y="157" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="16" fill="#50667b" >GLA University · CSE ’28 · Agra, India</text>
+<rect x="764" y="30" width="163" height="120" fill="#d4e0e9" rx="8"/>
+<rect x="781" y="43" width="129" height="94" fill="#9baebd" />
+<rect x="787" y="49" width="117" height="82" fill="#e5e9ed" />
+<rect x="815" y="67" width="18" height="18" fill="#08758c" />
+<rect x="851" y="67" width="18" height="18" fill="#7046aa" />
+<rect x="808" y="93" width="68" height="7" fill="#15283b" />
+<rect x="820" y="100" width="45" height="13" fill="#176f4c" />
+<text x="845" y="125" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="13" fill="#15283b" text-anchor="middle" font-weight="bold">NS</text>
+<text x="845" y="173" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="10" fill="#176f4c" text-anchor="middle">OPEN TO PAID WORK</text>
+</svg>

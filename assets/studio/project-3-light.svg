@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 181" width="464" height="181" role="img" aria-labelledby="title desc"><title id="title">UPI Mesh Demo</title><desc id="desc">Demonstrates idempotent settlement. Synthetic ledger, not actual UPI funds.</desc>
+<rect x="0" y="0" width="464" height="181" fill="#e5e9ed" rx="16"/>
+<rect x="2" y="2" width="460" height="177" fill="#9baebd" rx="13"/>
+<rect x="3.5" y="3.5" width="457" height="174" fill="#edf3f6" rx="12"/>
+<rect x="12" y="11" width="4" height="4" fill="#176f4c" />
+<rect x="19" y="11" width="4" height="4" fill="#08758c" />
+<rect x="26" y="11" width="4" height="4" fill="#7046aa" />
+<rect x="18" y="23" width="92" height="92" fill="#d4e0e9" rx="7"/>
+<rect x="23" y="28" width="82" height="82" fill="#9baebd" rx="4"/>
+<rect x="27" y="32" width="74" height="74" fill="#e5e9ed" rx="3"/>
+<path d="M41 47 H86 V91 H41 Z M41 47 L86 91 M86 47 L41 91" fill="none" stroke="#176f4c" stroke-width="3" stroke-linecap="square"/>
+<rect x="38" y="44" width="9" height="9" fill="#176f4c" />
+<rect x="83" y="44" width="9" height="9" fill="#176f4c" />
+<rect x="38" y="88" width="9" height="9" fill="#176f4c" />
+<rect x="83" y="88" width="9" height="9" fill="#176f4c" />
+<rect x="57" y="63" width="15" height="15" fill="#e5e9ed" />
+<path d="M59 70 L63 74 L70 65" fill="none" stroke="#15283b" stroke-width="3" stroke-linecap="square"/>
+<text x="125" y="36" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="12" fill="#176f4c" font-weight="700" letter-spacing=".7">03 / SETTLE</text>
+<text x="125" y="62" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="22" fill="#15283b" font-weight="bold">UPI Mesh Demo</text>
+<text x="125" y="87" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="13.5" fill="#50667b" >Demonstrates idempotent settlement.</text>
+<text x="125" y="107" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="13.5" fill="#50667b" >Synthetic ledger, not actual UPI funds.</text>
+<rect x="18" y="127" width="428" height="1" fill="#9baebd" />
+<text x="18" y="149" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="11.8" fill="#176f4c" font-weight="700">JAVA · REST · SIMULATION</text>
+<text x="445" y="165" font-family="ui-monospace,DejaVu Sans Mono,monospace" font-size="12" fill="#15283b" text-anchor="end" font-weight="bold">OPEN →</text>
+</svg>
