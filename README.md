@@ -13,13 +13,21 @@ I build Node.js APIs and AI features that make failures visible instead of quiet
 
 Open to remote software engineering internships and paid freelance work. [Gmail](mailto:naman.2002.as@gmail.com) · [Explore Namancraft](https://namann5.github.io/namancraft/)
 
-## The Handoff Atlas
+## Step into my dev studio
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/handoff-atlas-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/handoff-atlas-light.svg">
-  <img src="./assets/handoff-atlas-light.svg" width="100%" alt="A route through four experiments: replay a packet, return a scan, settle a duplicate request once, and step through a voxel portal.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dev-studio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dev-studio-light.svg">
+  <img src="./assets/dev-studio-dark.svg" width="100%" alt="Naman's pixel-art developer room: Packet Analyzer replay monitor, DeepScan verification monitor, a simulated UPI Mesh server, GSSoC trophy, and a Namancraft portal.">
 </picture>
+
+<sub>An original pixel-art scene inspired by my projects. The monitor animations are illustrative, not live telemetry; the GSSoC PR total is self-reported.</sub>
+
+[Packet Analyzer](https://github.com/namann5/Packet_analyzer) · [DeepScan](https://github.com/namann5/Ai_deepfake) · [UPI Mesh Demo](https://github.com/namann5/UpiWithoutInternet) · [Enter Namancraft](https://namann5.github.io/namancraft/)
+
+## The Handoff Atlas
+
+Four experiments, one principle: systems should make their boundaries and failures visible.
 
 ### Replay / [Packet Analyzer](https://github.com/namann5/Packet_analyzer)
 
